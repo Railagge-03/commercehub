@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+next-env.d.ts
+# foto asli; yang dipakai ada di public/foto-tanaman/
+Foto Tanaman/
